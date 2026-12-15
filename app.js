@@ -214,10 +214,10 @@ const DEFAULT_PRODUCTS = [
     coa: "assets/coa-ghk-cu.jpg",
     price: 110,
     penPrice: 135,
-    unit: "50mg vial",
+    unit: "100mg vial",
     purity: "≥99%",
     desc: "A naturally occurring copper complex found in human plasma, studied for collagen synthesis stimulation, wound healing, antioxidant activity, and tissue remodeling.",
-    meta: ["50mg / vial", "≥99% Purity", "Lyophilized", "COA Included"],
+    meta: ["100mg / vial", "≥99% Purity", "Lyophilized", "COA Included"],
     detail: {
       overview: "GHK-Cu (Copper peptide GHK) is a naturally occurring copper-binding peptide found in human plasma, studied for its role as a multi-functional signaling molecule. Research investigates its interactions with over 4,000 human genes involved in tissue remodeling and cellular signaling.",
       benefits: [
