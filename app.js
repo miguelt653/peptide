@@ -115,7 +115,7 @@ const DEFAULT_PRODUCTS = [
     unit: "20mg vial",
     purity: "≥99%",
     desc: "A next-generation triple receptor agonist (GLP-1, GIP, and glucagon) being actively studied for metabolic regulation, body composition, and energy balance.",
-    meta: ["20mg / vial", "≥99% Purity", "Lyophilized", "COA Included"],
+    meta: ["20mg / vial", "≥99% Purity", "Lyophilized", "Lasts 8-12 wks", "COA Included"],
     detail: {
       overview: "GLP-3 is a first-in-class triple receptor agonist targeting GIP, GLP-1, and glucagon receptors simultaneously. It has been the subject of research examining multi-pathway metabolic receptor activation, with studies investigating its broad metabolic signaling interactions.",
       benefits: [
@@ -153,7 +153,7 @@ const DEFAULT_PRODUCTS = [
     unit: "30mg vial",
     purity: "≥99%",
     desc: "A dual glucose-dependent insulinotropic polypeptide (GIP) and glucagon-like peptide-1 (GLP-1) receptor agonist, studied in research settings for its dual-receptor activation properties and associated metabolic signaling interactions.",
-    meta: ["30mg / vial", "≥99% Purity", "Lyophilized", "COA Included"],
+    meta: ["30mg / vial", "≥99% Purity", "Lyophilized", "Lasts 4-8 wks", "COA Included"],
     detail: {
       overview: "Tirzepatide is a synthetic dual-receptor agonist engineered to activate both GIP and GLP-1 receptors simultaneously. Research has examined its combined-pathway metabolic signaling, with studies investigating how co-activating these two receptor systems compares to single-pathway GLP-1 research models.",
       benefits: [
@@ -184,7 +184,7 @@ const DEFAULT_PRODUCTS = [
     unit: "500mg vial",
     purity: "≥99%",
     desc: "A critical coenzyme present in every living cell, studied extensively for cellular energy production, mitochondrial function, DNA repair, and longevity pathways.",
-    meta: ["500mg / vial", "≥99% Purity", "Lyophilized", "COA Included"],
+    meta: ["500mg / vial", "≥99% Purity", "Lyophilized", "Lasts ~5 wks", "COA Included"],
     detail: {
       overview: "NAD+ delivers pharmaceutical-grade nicotinamide adenine dinucleotide at a 500mg research dose. NAD+ is a master coenzyme involved in every major metabolic pathway and is studied for its role in cellular signaling, declining in availability with age and metabolic stress.",
       benefits: [
@@ -217,7 +217,7 @@ const DEFAULT_PRODUCTS = [
     unit: "100mg vial",
     purity: "≥99%",
     desc: "A naturally occurring copper complex found in human plasma, studied for collagen synthesis stimulation, wound healing, antioxidant activity, and tissue remodeling.",
-    meta: ["100mg / vial", "≥99% Purity", "Lyophilized", "COA Included"],
+    meta: ["100mg / vial", "≥99% Purity", "Lyophilized", "Lasts 8-10 wks", "COA Included"],
     detail: {
       overview: "GHK-Cu (Copper peptide GHK) is a naturally occurring copper-binding peptide found in human plasma, studied for its role as a multi-functional signaling molecule. Research investigates its interactions with over 4,000 human genes involved in tissue remodeling and cellular signaling.",
       benefits: [
@@ -250,7 +250,7 @@ const DEFAULT_PRODUCTS = [
     unit: "10mg blend vial",
     purity: "≥99%",
     desc: "A complete recovery blend pairing BPC-157 (5mg) with TB-500 (5mg) — two of the most studied healing peptides — for comprehensive soft-tissue, tendon, and ligament recovery research.",
-    meta: ["BPC-157 5mg", "TB-500 5mg", "≥99% Purity", "COA Included"],
+    meta: ["BPC-157 5mg", "TB-500 5mg", "≥99% Purity", "Lasts ~4 wks", "COA Included"],
     detail: {
       overview: "BPC-157 and TB-500 combined in one vial — two peptides studied for their complementary roles in tissue-response and repair signaling pathway research. One vial, two peptides, investigated together for their complementary roles in local and systemic tissue-response signaling pathway research — studied for their distinct but synergistic receptor mechanisms.",
       benefits: [
@@ -281,7 +281,7 @@ const DEFAULT_PRODUCTS = [
     unit: "10mg vial",
     purity: "≥99%",
     desc: "A synthetic analog of growth hormone-releasing hormone (GHRH) that stimulates endogenous GH secretion in a physiological, pulsatile pattern, studied extensively in metabolic and body-composition research.",
-    meta: ["10mg / vial", "≥99% Purity", "Lyophilized", "COA Included"],
+    meta: ["10mg / vial", "≥99% Purity", "Lyophilized", "Lasts 2-4 wks", "COA Included"],
     detail: {
       overview: "Tesamorelin is a synthetic peptide analog of growth hormone-releasing hormone (GHRH), studied for its ability to stimulate the pituitary gland's natural, pulsatile release of growth hormone rather than introducing exogenous GH directly.",
       benefits: [
@@ -314,7 +314,7 @@ const DEFAULT_PRODUCTS = [
     unit: "10mg vial",
     purity: "≥99%",
     desc: "A synthetic analogue of alpha-melanocyte-stimulating hormone (α-MSH), studied for its effect on melanogenesis (skin pigmentation) and the tanning response with reduced UV exposure.",
-    meta: ["10mg / vial", "≥99% Purity", "Lyophilized", "COA Included"],
+    meta: ["10mg / vial", "≥99% Purity", "Lyophilized", "Lasts ~4 wks", "COA Included"],
     detail: {
       overview: "Melanotan II is a cyclic synthetic analog of alpha-melanocyte-stimulating hormone (α-MSH). Research investigates its activation of melanocortin receptors throughout the body, with studies examining pigmentation pathway signaling, appetite-related signaling, and neuroendocrine receptor interactions.",
       benefits: [
@@ -345,7 +345,7 @@ const DEFAULT_PRODUCTS = [
     unit: "1500mg vial",
     purity: "≥99%",
     desc: "Glutathione is the body's primary endogenous antioxidant, synthesized from glutamine, cysteine, and glycine. Injectable glutathione is studied for its systemic bioavailability in research models examining broad antioxidant and detoxification signaling.",
-    meta: ["1500mg / vial", "≥99% Purity", "Lyophilized"],
+    meta: ["1500mg / vial", "≥99% Purity", "Lyophilized", "Lasts ~4 wks"],
     detail: {
       overview: "Glutathione is a naturally occurring tripeptide (glutamate, cysteine, glycine) produced in nearly every cell of the body. Research has focused on its central role as the body's primary intracellular antioxidant, its involvement in Phase II liver detoxification, and its influence on immune cell function.",
       benefits: [
